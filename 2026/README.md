@@ -13,6 +13,7 @@ Speaker slides from RVAsec 2026.
 - [Daniela Lulli - Securing AI and the Data That Powers It](./Daniela_Lulli-Securing-AI-and-the-Data-That-Powers-It.pdf)
 - [David S. Reign - A Peek Behind the Curtain](./David_S._Reign-A-Peek-Behind-the-Curtain.zip)
 - [Evan Typansky - Building Custom Detections with Zeek and Spicy](./Evan_Typansky-Building-Custom-Detections-with-Zeek-and-Spicy.pdf)
+- [Heather Antoinetti - Breaking The Silence](./Heather_Antoinetti-Breaking-The-Silence.pdf)
 - [Jason Ross - Social Engineering the Machine](./Jason_Ross-Social-Engineering-the-Machine.pdf)
 - [Jeff Man - The State of Information Security Today](./Jeff_Man-The-State-of-Information-Security-Today.pdf)
 - [Joanna Behan - Unlocking Awareness](./Joanna_Behan-Unlocking-Awareness.pdf)
@@ -24,6 +25,7 @@ Speaker slides from RVAsec 2026.
 - [Nancy Coblenz - Gigawatts and Governance](./Nancy_Coblenz-Gigawatts-and-Governance.pdf)
 - [Nick Copi - Hacking Customized IDE Distributions](./Nick_Copi-Hacking-Customized-IDE-Distributions.pdf)
 - [Paul Brownridge - Flirting with AI](./Paul_Brownridge-Flirting-with-AI.pdf)
+- [Ryan O'Donnell - Catching Collection in M365](./Ryan_ODonnell-Catching-Collection-in-M365.pdf)
 - [Vas Khomyk - The Interview Engine](./Vas_Khomyk-The-Interview-Engine.pptx)
 - [Victoria Mosby - Use It Monday](./Victoria_Mosby-Use-It-Monday.pdf)
 

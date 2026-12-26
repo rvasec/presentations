@@ -9,6 +9,7 @@ readme="README.md"
 
 # Derive year from current directory name (e.g. .../2012 -> 2012).
 year="$(basename "$PWD")"
+[[ "$year" =~ ^[0-9]{4}$ ]] || { echo "Run from a year dir (got: $year)" >&2; exit 1; }
 
 {
     echo "# RVAsec $year Slides"
